@@ -308,9 +308,7 @@ def modify_item():
         elif command == "brand":
             # asking for new brand until something is entered
             while True:
-                value = input(
-                    "Enter new brand: "
-                ).strip()  # TODO fix capitalization after special character i.e: " ' "
+                value = input("Enter new brand: ").strip().title()
                 if value:
                     break
                 print("Brand cannot be empty.")
